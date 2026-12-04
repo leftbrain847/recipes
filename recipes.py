@@ -483,6 +483,67 @@ recipe(
 )
 
 
+recipe(
+    "Breaded Chicken Cutlets", "Poultry / pan-fry", 2,
+    "Thin cutlets, three-dish breading, shallow-fried.",
+    "Thin cutlets, three-dish breading, shallow-fried in Italian-style crumbs. "
+    "Two cutlets from 1/2 lb. About 35 min, most of it the rest.",
+    ["Set out three shallow dishes, for the flour, the egg and the crumbs",
+     "Have a wire rack ready \u2014 the breaded cutlets rest on it, and so do the fried ones"],
+    [
+        ("8 oz (225 g) boneless skinless chicken breast", [
+            (2, 1, "slice into\n2 cutlets\n\npound to an\neven 1/2 in\n\npat bone dry"),
+            (3, 3, "season\nboth sides"),
+            (4, 7, "dredge in order:\n\nflour, shake off\n\negg, let drip\n\ncrumbs, pressed\non firmly"),
+            (5, 7, "rest on a rack\n10\u201315 min\n\nthe coating bonds;\nskip this and it\nsheets off in\nthe pan"),
+            (6, 8, "fry 3 min\n\nflip ONCE\n\n2\u20133 min more,\nto 160\u00b0F"),
+            (7, 9, "rest on a rack\n3 min\n\ncarryover takes\nit to 165\u00b0F\n\nlemon at\nthe plate"),
+        ]),
+        ("1/2 tsp (3 g) kosher salt", []),
+        ("1/4 tsp (0.5 g) black pepper", []),
+        ("1/4 cup (30 g) all-purpose flour", [
+            (2, 1, "spread in a\nshallow dish"),
+            (3, 1, None),
+        ]),
+        ("1 large egg", [
+            (2, 2, "beat together"),
+            (3, 2, None),
+        ]),
+        ("1 tsp (5 mL) water", []),
+        ("1/2 cup (55 g) Italian-style breadcrumbs", [
+            (2, 1, "spread in a\nshallow dish"),
+            (3, 1, None),
+        ]),
+        ("1/3 cup (80 mL) neutral oil", [
+            (2, 1, "heat 1/8 in deep\nover medium"),
+            (3, 1, None),
+            (4, 1, None),
+            (5, 1, None),
+        ]),
+        ("lemon wedges, to serve", [
+            (2, 1, "cut"),
+            (3, 1, None),
+            (4, 1, None),
+            (5, 1, None),
+            (6, 1, None),
+        ]),
+    ],
+    [
+        "THE THREE DISHES ARE NOT CEREMONY. Flour dries the surface and gives the egg something to grip, the egg is the glue, the crumbs are the crust. Skip the flour and the breading comes off in one sheet the first time you turn it.",
+        "Italian-style crumbs arrive already salted and herbed \u2014 roughly 200\u2013300 mg sodium per 1/4 cup, often with cheese and garlic powder too. That is why the chicken gets only 1/2 tsp of salt and the crumbs get nothing added. With plain crumbs or panko, season the crumbs and raise the salt on the chicken.",
+        "Even thickness beats thinness. A cutlet with one fat end cooks unevenly no matter how thin the rest is; pound the fat end down to meet the thin one rather than flattening the whole thing.",
+        "Medium heat, not medium-high. Italian-style crumbs are far finer than panko and darken well before the inside is done. A dropped crumb should sizzle steadily, not furiously.",
+        "The 10\u201315 minute rest after breading is the step everyone skips. The coating hydrates and bonds to the chicken; without it the crust separates and slides.",
+        "Flip once. Every extra turn knocks crumbs loose and lands them in the oil, where they burn and then season everything after them.",
+        "A rack, never paper towel. Paper traps steam and the bottom crust goes soft inside a minute.",
+        "Pull at 160\u00b0F and let it rest. Breast meat goes dry fast past 165, and carryover covers the last five degrees on its own.",
+        "Sodium runs about 450 mg a cutlet as written, and most of it is the crumbs rather than the salt you add. Plain breadcrumbs plus your own dried herbs roughly halves that.",
+        "Scales without changing the breading. 1/2 lb is two cutlets; the flour, egg and crumb quantities cover up to 1 lb, because most of what is in those dishes stays in them.",
+    ],
+    6,
+)
+
+
 # ===========================================================================
 # Cook order
 # ---------------------------------------------------------------------------
@@ -585,4 +646,14 @@ COOK = {
  "Cool fully (4 hr). Cool on a rack for at least 4 hours before slicing so the filling sets.",
 ],
 
+"Breaded Chicken Cutlets": [
+ "Cut the cutlets. Lay the 8 oz breast flat with your palm on top and slice it horizontally into two. Pound any thick spots to an even 1/2 in \u2014 even thickness matters more than thinness, so bring the fat end down to meet the thin one rather than flattening everything.",
+ "Dry and season. Pat both sides bone dry, then season with the 1/2 tsp salt and 1/4 tsp pepper. Dry chicken is what the flour needs to grip; a damp surface is the usual reason breading slides.",
+ "Set up three shallow dishes: the 1/4 cup flour, the egg beaten with 1 tsp water, and the 1/2 cup breadcrumbs. Nothing goes into the crumbs \u2014 Italian-style are already salted and herbed.",
+ "Bread each cutlet in that order. Flour, and shake off the excess. Egg, and let it drip. Crumbs, pressed on firmly with your palm.",
+ "Rest 10\u201315 min on a wire rack. This is the step everyone skips: the coating hydrates and bonds to the meat, and without it the crust separates in the pan.",
+ "Heat 1/8 in of oil over medium until a dropped crumb sizzles steadily. Medium, not higher \u2014 these crumbs are fine and will darken before the inside is done.",
+ "Fry 3 min, flip once, then 2\u20133 min more, until the thickest part reads 160\u00b0F. Turning it repeatedly knocks crumbs into the oil, where they burn.",
+ "Rest 3 min on the rack, not on paper towel, which steams the bottom crust soft. Carryover takes it to 165\u00b0F. Lemon at the plate.",
+],
 }
